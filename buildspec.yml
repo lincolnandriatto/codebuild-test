@@ -14,11 +14,12 @@ phases:
       - echo "Instalando dependências..."
   pre_build:
     commands:
-      - echo "MEU_PARAMETRO_1: " $MEU_PARAMETRO_1
       - echo "Executando testes unitários e validações..."
   build:
     commands:
       - echo "Compilando a aplicação..."
+      - echo "Iniciando build no ambiente $AMBIENTE"
+      - echo "O valor recebido foi $MEU_PARAMETRO_1"      
   post_build:
     commands:
       - echo "Build finalizado com sucesso!"
