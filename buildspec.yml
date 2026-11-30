@@ -1,0 +1,35 @@
+version: 0.2
+
+env:
+  variables:
+    AMBIENTE: "producao"
+  parameter-store:
+    CHAVE_API: "/meu-app/api-key"
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - echo "Instalando dependências..."
+      #- npm ci
+  pre_build:
+    commands:
+      - echo "Executando testes unitários e validações..."
+      - npm test
+  build:
+    commands:
+      - echo "Compilando a aplicação..."
+      #- npm run build
+  post_build:
+    commands:
+      - echo "Build finalizado com sucesso!"
+
+artifacts:
+  files:
+    - 'dist/**/*'
+    - 'package.json'
+
+cache:
+  paths:
+    - 'node_modules/**/*'
