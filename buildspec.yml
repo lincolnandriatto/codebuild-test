@@ -17,7 +17,7 @@ phases:
       - echo "Executando testes unitários e validações..."
   build:
     commands:
-      - echo "AMBIENTE: " $AMBIENTE
+      - echo "AMBIENTE DE EXECUÇÃO: " $AMBIENTE
       - echo "Compilando a aplicação..."
   post_build:
     commands:
