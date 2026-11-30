@@ -14,6 +14,7 @@ phases:
       - echo "Instalando dependências..."
   pre_build:
     commands:
+      - echo "MEU_PARAMETRO_1: " $MEU_PARAMETRO_1
       - echo "Executando testes unitários e validações..."
   build:
     commands:
