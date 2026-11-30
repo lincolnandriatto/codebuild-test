@@ -18,8 +18,7 @@ phases:
   build:
     commands:
       - echo "Compilando a aplicação..."
-      - echo "Iniciando build no ambiente $AMBIENTE"
-      - echo "O valor recebido foi $MEU_PARAMETRO_1"      
+      - echo "Iniciando build no ambiente $AMBIENTE" 
   post_build:
     commands:
       - echo "Build finalizado com sucesso!"
