@@ -7,6 +7,7 @@ const {
 const client = new SecretsManagerClient({ region: "sa-east-1" });
 
 async function upsertSecret(secretName, secretValue) {
+	
   // Converte para string JSON caso você passe um objeto
   const secretString =
     typeof secretValue === "string" ? secretValue : JSON.stringify(secretValue);
