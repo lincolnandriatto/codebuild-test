@@ -15,10 +15,12 @@ phases:
   pre_build:
     commands:
       - echo "Executando testes unitários e validações..."
+      - npm i 
   build:
     commands:
       - echo "AMBIENTE DE EXECUÇÃO: " $AMBIENTE
       - echo "Compilando a aplicação..."
+      - node index.js
   post_build:
     commands:
       - echo "Build finalizado com sucesso!"
