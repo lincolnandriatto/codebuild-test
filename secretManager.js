@@ -1,7 +1,6 @@
 const {
   SecretsManagerClient,
   PutSecretValueCommand,
- // DescribeSecretCommand,
   CreateSecretCommand,
 } = require("@aws-sdk/client-secrets-manager");
 
@@ -44,51 +43,4 @@ async function upsertSecret(secretName, secretValue) {
   }
 }
 
-// --- Exemplo de uso ---
-/*async function run() {
-  const nomeDoSegredo = "meu-app/producao/api-key";
-  const dadosDoSegredo = {
-    apiKey: "12345-abcde",
-    url: "https://exemplo.com",
-  };
-
-  await upsertSecret(nomeDoSegredo, dadosDoSegredo);
-}
-
-run();*/
-
 module.exports = { upsertSecret }
-
-/*async function garantirSegredo(secretName, secretValue) {
-  try {
-    // 1. Verifica se o segredo já existe
-    const describeCommand = new DescribeSecretCommand({ SecretId: secretName });
-    const existingSecret = await client.send(describeCommand);
-    
-    console.log(`O segredo "${secretName}" já existe. ARN: ${existingSecret.ARN}`);
-    return existingSecret;
-
-  } catch (error) {
-    // 2. Se não existir, cria o segredo
-    if (error.name === "ResourceNotFoundException") {
-      console.log(`Segredo "${secretName}" não encontrado. Criando...`);
-      
-      const createCommand = new CreateSecretCommand({
-        Name: secretName,
-        SecretString: typeof secretValue === "string" 
-          ? secretValue 
-          : JSON.stringify(secretValue),
-      });
-
-      const createdSecret = await client.send(createCommand);
-      console.log(`Segredo criado com sucesso! ARN: ${createdSecret.ARN}`);
-      return createdSecret;
-    }
-
-    // Repassa outros erros (ex: falta de permissão IAM, erro de rede)
-    throw error;
-  }
-}
-
-module.exports = { upsertSecret }
-*/

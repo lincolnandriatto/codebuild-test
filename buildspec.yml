@@ -18,7 +18,6 @@ phases:
       - npm i 
   build:
     commands:
-      - echo "AMBIENTE DE EXECUÇÃO: " $AMBIENTE
       - echo "Compilando a aplicação..."
       - node index.js
   post_build:
