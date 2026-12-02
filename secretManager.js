@@ -4,7 +4,7 @@ const {
   CreateSecretCommand,
 } = require("@aws-sdk/client-secrets-manager");
 
-const client = new SecretsManagerClient({ region: "sa-east-1" }); // Altere para sua região
+const client = new SecretsManagerClient({ region: "sa-east-1" });
 
 async function upsertSecret(secretName, secretValue) {
   // Converte para string JSON caso você passe um objeto
