@@ -25,12 +25,3 @@ phases:
   post_build:
     commands:
       - echo "Build finalizado com sucesso!"
-
-#artifacts:
-#  files:
-#    - 'dist/**/*'
-#    - 'package.json'
-
-#cache:
-#  paths:
-#    - 'node_modules/**/*'
