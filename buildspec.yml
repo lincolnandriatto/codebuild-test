@@ -19,8 +19,8 @@ phases:
   build:
     commands:
       - echo "Compilando a aplicação..."
-      - echo "Executando a aplicação $AMBIENTE "
-      - echo "Executando a user $USER "
+      - echo "Iniciando build no ambiente $AMBIENTE" 
+      - echo "Executando a user $USER"
       - node index.js
   post_build:
     commands:
