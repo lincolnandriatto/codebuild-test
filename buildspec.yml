@@ -1,10 +1,10 @@
 version: 0.2
 
 env:
-  variables:
-    AMBIENTE: "producao"
-  parameter-store:
-    CHAVE_API: "/meu-app/api-key"
+  # variables:
+  #   AMBIENTE: "producao"
+  # parameter-store:
+  #   CHAVE_API: "/meu-app/api-key"
 
 phases:
   install:
