@@ -24,8 +24,9 @@ phases:
     commands:
       - cd .. 
       - echo "Compilando a aplicação..."
-      - echo "Iniciando build no ambiente $AMBIENTE" 
+      - echo "Iniciando build no client $client_id" 
       - echo "Executando a user $USER"
+      - npm i 
       - npx playwright test
       - node index.js
   post_build:

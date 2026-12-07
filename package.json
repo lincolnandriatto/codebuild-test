@@ -17,7 +17,8 @@
   },
   "homepage": "https://github.com/lincolnandriatto/codebuild-test#readme",
   "dependencies": {
-    "@aws-sdk/client-secrets-manager": "^3.1183.0"
+    "@aws-sdk/client-secrets-manager": "^3.1183.0",
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",

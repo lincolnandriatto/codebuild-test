@@ -51,7 +51,6 @@ testem.log
 .DS_Store
 Thumbs.db
 
-tests/
 tests-node
 tests-pg
 .angular
