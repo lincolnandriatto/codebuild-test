@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "scripts": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lincolnandriatto/codebuild-test.git"
@@ -20,5 +18,9 @@
   "homepage": "https://github.com/lincolnandriatto/codebuild-test#readme",
   "dependencies": {
     "@aws-sdk/client-secrets-manager": "^3.1183.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
   }
 }

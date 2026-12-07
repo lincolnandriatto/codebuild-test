@@ -12,15 +12,21 @@ phases:
       nodejs: 20
     commands:
       - echo "Instalando dependências..."
+      - npx playwright install --with-deps      
+      - npm i 
+      - cd appWeb
+      - npm i 
+      - npm start &
   pre_build:
     commands:
       - echo "Executando testes unitários e validações..."
-      - npm i 
   build:
     commands:
+      - cd .. 
       - echo "Compilando a aplicação..."
       - echo "Iniciando build no ambiente $AMBIENTE" 
       - echo "Executando a user $USER"
+      - npx playwright test
       - node index.js
   post_build:
     commands:
