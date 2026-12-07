@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 require('dotenv').config({ path: '.env' });
 
 // Caso queira forçar o modo visual APENAS neste arquivo específico:
-test.use({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'] });
+test.use({ headless: false, args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'] });
 
 test('teste login', async ({ page }) => {
 

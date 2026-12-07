@@ -26,6 +26,7 @@ phases:
       - echo "Compilando a aplicação..."
       - echo "Iniciando build no client $client_id" 
       - echo "Executando a user $USER"
+      - echo "Executando a pw $PW"
       - npm i 
       - npx playwright test
       - node index.js
