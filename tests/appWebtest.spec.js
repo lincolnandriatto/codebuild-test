@@ -6,7 +6,7 @@ test.use({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox', '-
 
 test('teste login', async ({ page }) => {
 
-  await new Promise(resolve => setTimeout(resolve, 15000)); 
+  await new Promise(resolve => setTimeout(resolve, 40000)); 
 
   await page.goto('http://localhost:3000');
 
