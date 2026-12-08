@@ -16,10 +16,12 @@ phases:
       - npm i 
       - cd appWeb
       - npm i 
-      - npm start &
+      
   pre_build:
     commands:
+      - npm start > app.log 2>&1 &
       - echo "Executando testes unitários e validações..."
+      - npx wait-on http://localhost:3000 -t 60000 -y
   build:
     commands:
       - cd .. 
@@ -27,6 +29,7 @@ phases:
       - echo "Iniciando build no client $client_id" 
       - echo "Executando a user $USER"
       - echo "Executando a pw $PW"
+      - curl http://localhost:3000
       - npm i 
       - npx playwright test
       - node index.js
