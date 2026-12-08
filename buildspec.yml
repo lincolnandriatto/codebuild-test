@@ -2,9 +2,9 @@ version: 0.2
 
 # env:
 #   variables:
-#     AMBIENTE: "producao"
-#   parameter-store:
-#     CHAVE_API: "/meu-app/api-key"
+#     AMBIENTE: ""
+#   secrets-manager:
+#     PW: "app/user:us"
 
 phases:
   install:
@@ -36,3 +36,8 @@ phases:
   post_build:
     commands:
       - echo "Build finalizado com sucesso!"
+
+cache:
+  paths:
+    - 'node_modules/**/*'
+    - '/root/.cache/ms-playwright/**/*'
