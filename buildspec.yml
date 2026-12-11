@@ -33,7 +33,7 @@ phases:
     commands:
       - echo "Build finalizado com sucesso!"
 
-cache:
-  paths:
-    - 'node_modules/**/*'
-    - '/root/.cache/ms-playwright/**/*'
+#cache:
+#  paths:
+#    - 'node_modules/**/*'
+#    - '/root/.cache/ms-playwright/**/*'
