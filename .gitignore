@@ -58,3 +58,4 @@ test.env
 env.js
 /dist
 /.angular
+.env
