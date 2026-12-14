@@ -12,7 +12,8 @@ phases:
       nodejs: 20
     commands:
       - echo "Instalando dependências..."
-      - npx playwright install --with-deps      
+      # - npx playwright install --with-deps
+      - npm init playwright@latest      
       - npm i 
       - cd appWeb
       - npm i 
