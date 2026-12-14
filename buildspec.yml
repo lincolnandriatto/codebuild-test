@@ -12,6 +12,12 @@ phases:
       nodejs: 20
     commands:
       - echo "Instalando dependências..."
+      - mkdir -p /opt/ms-playwright
+      - cd /opt
+      - chmod -R 777 ms-playwright
+      - export PLAYWRIGHT_BROWSERS_PATH=/opt/ms-playwright
+      - npx playwright install --with-deps chromium
+
       # - npx playwright install --with-deps
       - npx playwright install --with-deps chromium
       - npm init playwright@latest      
