@@ -13,6 +13,7 @@ phases:
     commands:
       - echo "Instalando dependências..."
       # - npx playwright install --with-deps
+      - npx playwright install --with-deps chromium
       - npm init playwright@latest      
       - npm i 
       - cd appWeb
