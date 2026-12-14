@@ -54,7 +54,7 @@ Thumbs.db
 tests-node
 tests-pg
 .angular
-.env
+test.env
 env.js
 /dist
 /.angular
