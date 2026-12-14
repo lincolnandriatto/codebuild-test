@@ -12,7 +12,7 @@ phases:
       nodejs: 20
     commands:
       - echo "Instalando dependências..."
-      - npx playwright install chromium
+      - npx playwright install --with-deps chromium
       - cd appWeb
       - npm i 
       
